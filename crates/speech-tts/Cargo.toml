@@ -1,0 +1,13 @@
+[package]
+name = "speech-tts"
+version.workspace = true
+edition.workspace = true
+
+[features]
+default = []
+train = ["burn/autodiff"]
+
+[dependencies]
+burn = { workspace = true }
+speech-core = { path = "../speech-core" }
+speech-nn = { path = "../speech-nn" }

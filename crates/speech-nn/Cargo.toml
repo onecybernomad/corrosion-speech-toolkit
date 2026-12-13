@@ -1,0 +1,7 @@
+[package]
+name = "speech-nn"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+burn = { workspace = true }

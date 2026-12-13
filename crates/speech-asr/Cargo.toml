@@ -1,0 +1,9 @@
+[package]
+name = "speech-asr"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+burn = { workspace = true }
+speech-core = { path = "../speech-core" }
+speech-nn = { path = "../speech-nn" }

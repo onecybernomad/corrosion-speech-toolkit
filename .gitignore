@@ -1,0 +1,50 @@
+# ==========================================
+# Rust / Cargo / Tauri (src-tauri)
+# ==========================================
+# Compiled binaries, build artifacts, and bundles (.deb, .AppImage, .msi, .dmg)
+/src-tauri/target/
+target/
+
+# Tauri v2 auto-generated capability schemas
+/src-tauri/gen/schemas/
+
+# Optional: Uncomment if building for mobile and regenerating projects locally
+# /src-tauri/gen/android/
+# /src-tauri/gen/apple/
+
+# ==========================================
+# JavaScript / Node / Frontend
+# ==========================================
+node_modules/
+dist/
+dist-ssr/
+build/
+.vite/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+bun-debug.log*
+
+# Environment variables & local secrets
+.env
+.env.local
+.env.*.local
+
+# ==========================================
+# OS & Editor Files
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo

@@ -1,0 +1,14 @@
+[package]
+name = "speech-core"
+version.workspace = true
+edition.workspace = true
+
+[features]
+default = ["cpu"]
+cpu = ["burn/ndarray"]
+gpu = ["burn/wgpu"]
+train = ["burn/autodiff"]
+
+[dependencies]
+burn = { workspace = true }
+serde = { workspace = true }
